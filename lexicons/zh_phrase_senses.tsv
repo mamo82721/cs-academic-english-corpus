@@ -1,0 +1,955 @@
+# 常用片語、搭配詞、寫作詞組的中文意思（本平台人工編寫，依資工論文語境）。格式：英文<TAB><TAB>中文意思
+# 搭配詞以原形書寫（例如 use datum = use data）。不完整的片段標示其常見完整說法。
+# --- 修正 ECDICT 不符合論文語境的釋義 ---
+be used to		用來、用於（論文中多為 can be used to）
+in this case		在這種情況下
+in the field		在…領域
+in order		為了（in order to）
+in terms		就…而言（in terms of）
+with respect		關於、相對於（with respect to）
+set to		設為、設定為
+applied to		應用於
+approach to		…的方法、處理…的方式
+training data		訓練資料
+open source		開放原始碼
+black box		黑盒子
+closed form		封閉形式（解析解）
+right hand		右側（right-hand side）
+mutual information		互資訊
+normal distribution		常態分佈
+in general		一般而言
+refers to		指的是
+refer to		指、參閱
+upper bound		上界
+similar to		類似於
+so that		以便、使得
+more than		超過、多於
+less than		少於、小於
+large number		大量（a large number of）
+low level		低層次的、低階
+high performance		高效能
+real time		即時
+new model		新模型
+mobile device		行動裝置
+virtual reality		虛擬實境
+false positive		偽陽性、誤報
+long time		長時間
+real life		現實生活
+contextual information		情境資訊、上下文資訊
+objective function		目標函數
+loss function		損失函數
+convex function		凸函數
+in this context		在此情境下
+at the same time		同時
+on top of		在…之上、除了…之外
+as it is		照現狀、實際上
+to the number of		與…的數量（相關）
+focus on		著重於、聚焦於
+followed by		接著是、其後為
+in practice		在實務上
+in particular		特別是
+corresponding to		對應於
+a wide range of		各式各樣的、廣泛的
+in terms of		就…而言、在…方面
+as well as		以及、和
+a set of		一組
+such as		例如
+due to		由於
+data set		資料集
+uniform distribution		均勻分佈
+total number		總數
+fine tune		微調
+fine tuning		微調
+general purpose		通用的
+random variable		隨機變數
+as shown		如…所示
+need to		需要
+lead to		導致
+in contrast		相較之下
+in the context of		在…的情境下
+a range of		一系列的
+in this way		透過這種方式
+at the end		最後、在…結尾
+in the field of		在…領域
+a number of		一些、多個
+gradient descent		梯度下降
+time series		時間序列
+feature extraction		特徵擷取
+large scale		大規模的
+experimental result		實驗結果
+low cost		低成本
+long term		長期的
+optimal policy		最佳策略
+current state		目前狀態
+overall performance		整體效能
+# --- 寫作詞組 ---
+in this section		在本節中
+can be used		可以被使用、可用於
+on the other		另一方面（on the other hand）
+the other hand		另一方面（on the other hand）
+shown in figure		如圖所示
+the set of		…的集合
+it can be		它可以被…、可以…
+is used to		被用來
+of the proposed		所提出的…（of the proposed method）
+the effectiveness of		…的有效性
+the fact that		…這一事實
+the results of		…的結果
+the context of		…的情境、…的脈絡
+can not be		無法被…、不能被…
+that can be		可以被…的
+the case of		…的情況
+in the following		在以下內容中
+is based on		是基於…、以…為基礎
+the development of		…的發展、…的開發
+of the data		資料的
+the size of		…的大小、…的規模
+of the model		模型的
+in the context		在…的情境下（in the context of）
+in this work		在本研究中
+in the case		在…的情況下（in the case of）
+which can be		這可以被…、其可…
+we show that		我們證明／說明…
+the quality of		…的品質
+the impact of		…的影響
+there is no		沒有…、不存在…
+is defined as		被定義為
+can be used to		可用來
+the need for		對…的需求
+as shown in figure		如圖所示
+in the literature		在文獻中
+shown in table		如表所示
+is shown in		如…所示
+shown in fig		如圖所示
+the accuracy of		…的準確率
+the value of		…的值、…的價值
+in this study		在本研究中
+can be seen		可以看出
+the proof of		…的證明
+the importance of		…的重要性
+the field of		…的領域
+the problem of		…的問題
+are shown in		如…所示
+in the same		在同一…
+can be found		可以在…找到
+the proposed method		所提出的方法
+at the same		同時（at the same time）
+can also be		也可以被…
+need to be		需要被…
+the distribution of		…的分佈
+in the first		在第一…
+the effect of		…的效果、…的影響
+the definition of		…的定義
+we do not		我們不…
+of the most		最…的之一
+the ability to		…的能力
+it is not		這不是…、並非…
+are used to		被用來
+total number of		…的總數
+the presence of		…的存在
+we observe that		我們觀察到
+the application of		…的應用
+large number of		大量的…
+goal is to		目標是…
+the same time		同時（at the same time）
+of the system		系統的
+be found in		可在…中找到
+the process of		…的過程
+we find that		我們發現
+the total number		總數（the total number of）
+we need to		我們需要
+the probability of		…的機率
+the form of		…的形式
+is the number		是…的數量（is the number of）
+of this paper		本論文的
+the total number of		…的總數
+is given by		由…給出、等於…
+is the number of		是…的數量
+we focus on		我們著重於
+the amount of		…的量
+with probability at		以至少…的機率（with probability at least）
+probability at least		機率至少為
+the output of		…的輸出
+can be found in		可在…中找到
+we assume that		我們假設
+with probability at least		以至少…的機率
+wide range of		各式各樣的、廣泛的
+of the network		網路的
+results show that		結果顯示
+we note that		我們注意到、值得注意的是
+it is possible		有可能（it is possible to）
+that it is		它是…、這是…
+is one of		是…之一
+the cost of		…的成本
+needs to be		需要被…
+the choice of		…的選擇
+the integration of		…的整合
+referred to as		稱為
+a wide range		廣泛的（a wide range of）
+a subset of		…的子集
+it does not		它不…
+with the same		具有相同的…
+the training data		訓練資料
+the complexity of		…的複雜度
+to ensure that		以確保
+the end of		…的結尾、…的末端
+of the algorithm		演算法的
+a large number		大量的（a large number of）
+allows us to		讓我們能夠
+is able to		能夠
+the model to		讓模型…
+it is important		很重要（it is important to）
+of the input		輸入的
+is important to		…很重要
+the proposed model		所提出的模型
+for a given		對於給定的…
+the lack of		…的缺乏
+the concept of		…的概念
+of the same		相同的…
+of the two		兩者的
+in the second		在第二…
+in the form		以…的形式（in the form of）
+have been proposed		已被提出
+the analysis of		…的分析
+in recent years		近年來
+proof of theorem		定理的證明
+that there is		存在…、有…
+this is because		這是因為
+in the next		在下一…
+different types of		不同類型的
+one of the most		最…的之一
+the model is		模型是…、模型被…
+the implementation of		…的實作
+in the previous		在先前的…
+the design of		…的設計
+is possible to		有可能…
+the goal of		…的目標
+it is important to		…是很重要的
+the difference between		…之間的差異
+as shown in fig		如圖所示
+of the original		原始的…
+may not be		可能不是…、可能無法…
+it is possible to		有可能…、可以…
+we have that		可得、我們有
+the training set		訓練集
+the sum of		…的總和
+to the best		據我們所知（to the best of our knowledge）
+the results are		結果是…、結果顯示…
+that the proposed		所提出的…
+is equivalent to		等價於、等同於
+the relationship between		…之間的關係
+at least one		至少一個
+a combination of		…的組合
+this can be		這可以…
+we can see		我們可以看到
+to the same		到相同的…
+can lead to		可能導致
+as shown in table		如表所示
+was used to		被用來
+are presented in		呈現於…
+an overview of		…的概述
+the purpose of		…的目的
+it is also		它也…、這也是…
+between the two		兩者之間
+can be applied		可被應用（can be applied to）
+we refer to		我們稱…為、我們參考…
+this paper is		本論文…
+an example of		…的一個例子
+is set to		被設為
+a function of		…的函數
+be applied to		被應用於
+it has been		已經…
+in the network		在網路中
+in the data		在資料中
+in the training		在訓練（過程）中
+is used for		被用於
+is similar to		類似於
+is due to		是由於
+are based on		是基於…
+the efficiency of		…的效率
+to show that		以證明／說明…
+the structure of		…的結構
+the best of		據我們所知（to the best of our knowledge）
+the role of		…的角色、…的作用
+there are two		有兩個…
+is necessary to		有必要…
+the ground truth		真實標註（ground truth）
+the existence of		…的存在
+as illustrated in		如…所示
+be used in		被用於
+is the most		是最…的
+described in section		在第…節中說明
+in the last		在最後的…、在過去的…
+the result of		…的結果
+the level of		…的程度、…的層級
+we see that		我們看到
+as the number		隨著…的數量（as the number of）
+the type of		…的類型
+in our experiments		在我們的實驗中
+of the target		目標的
+is presented in		呈現於…
+as the number of		隨著…的數量
+the objective function		目標函數
+if and only		若且唯若（if and only if）
+of the first		第一個…的
+the loss function		損失函數
+as described in		如…所述
+if and only if		若且唯若
+of the paper		本論文的
+the experimental results		實驗結果
+of machine learning		機器學習的
+of the form		具有…形式的
+this means that		這表示
+to the best of		據我們所知（to the best of our knowledge）
+we aim to		我們的目標是
+deep learning models		深度學習模型
+the combination of		…的組合
+of the current		目前的…
+of the training		訓練的
+on the same		在相同的…上
+number of samples		樣本數
+for the first		第一次（for the first time）
+we found that		我們發現
+illustrated in figure		如圖所示
+of our knowledge		據我們所知（to the best of our knowledge）
+can be obtained		可以獲得
+are able to		能夠
+the length of		…的長度
+best of our knowledge		據我們所知
+the best of our knowledge		據我們所知
+is the first		是第一個…
+is the same		是相同的
+it is worth		值得…（it is worth noting that）
+the risk of		…的風險
+the influence of		…的影響
+an accuracy of		準確率為…
+the distance between		…之間的距離
+is easy to		很容易…
+it should be		應該…（it should be noted that）
+discussed in section		在第…節中討論
+than that of		比…的（更）
+to deal with		處理、應對
+that for any		對於任意…
+have the same		具有相同的…
+of this study		本研究的
+the effects of		…的影響
+that do not		不…的
+number of iterations		迭代次數
+of the number		…的數量（of the number of）
+of deep learning		深度學習的
+internet of things		物聯網
+the order of		…的順序、…的數量級
+the proposed approach		所提出的方法
+are as follows		如下
+the limitations of		…的限制
+the potential of		…的潛力
+large language models		大型語言模型
+for each of		對於每一個…
+that the model		模型…
+as discussed in		如…所討論
+is designed to		被設計來
+it is necessary		有必要（it is necessary to）
+as a function		作為…的函數（as a function of）
+the values of		…的值
+the range of		…的範圍
+the need to		…的必要
+the scope of		…的範圍
+the characteristics of		…的特性
+of the number of		…的數量
+the most common		最常見的
+that have been		已經被…的
+of the dataset		資料集的
+the absence of		…的缺乏、沒有…
+in this article		在本文中
+the selection of		…的選擇
+that are not		不是…的
+systematic literature review		系統性文獻回顧
+can see that		可以看到
+the degree of		…的程度
+the potential to		有潛力…
+the behavior of		…的行為
+the proposed algorithm		所提出的演算法
+machine learning models		機器學習模型
+of the following		以下的…
+have been used		已被使用
+to that of		與…的相比
+the proof of theorem		定理的證明
+the benefits of		…的好處
+the test set		測試集
+the goal is		目標是
+the state of		…的狀態、目前最佳（state of the art）
+there are many		有許多…
+machine learning algorithms		機器學習演算法
+as part of		作為…的一部分
+is that it		在於它…
+does not require		不需要
+convolutional neural network		卷積神經網路
+this type of		這種類型的
+the most important		最重要的
+be used as		被用作
+it is necessary to		有必要…
+with high probability		以高機率
+as a function of		作為…的函數
+the parameters of		…的參數
+is applied to		被應用於
+the robustness of		…的穩健性
+can be easily		可以很容易地被…
+evaluate the performance		評估效能（evaluate the performance of）
+the learning rate		學習率
+deep neural networks		深度神經網路
+in the dataset		在資料集中
+to the original		與原始的…
+the task of		…的任務
+such that for		使得對於…
+is given in		見於…、列於…
+that we can		我們可以…
+the security of		…的安全性
+to the number		與…的數量（to the number of）
+the upper bound		上界
+is used in		被用於
+we want to		我們想要
+is equal to		等於
+is as follows		如下
+the results in		…中的結果
+they do not		它們不…
+small number of		少量的
+of the image		影像的
+have the following		具有以下…
+a list of		…的清單
+is organized as		安排如下（is organized as follows）
+organized as follows		安排如下
+is crucial for		對…至關重要
+has been used		已被使用
+two types of		兩種類型的
+in the appendix		在附錄中
+the training process		訓練過程
+can be computed		可以被計算
+that there are		有…、存在…
+of the main		主要的…
+we can see that		我們可以看到
+the first step		第一步
+of the study		研究的
+can be expressed		可以表示為
+the evaluation of		…的評估
+the creation of		…的建立
+on a single		在單一的…上
+the ratio of		…的比例
+it can be seen		可以看出
+of a single		單一…的
+the idea of		…的想法、…的概念
+to be used		要被使用的
+from the same		來自相同的…
+the ability of		…的能力
+the goal is to		目標是
+a neural network		一個神經網路
+the basis of		…的基礎
+its ability to		它…的能力
+in the original		在原始的…
+were used to		被用來
+amount of data		資料量
+do not have		沒有
+of the studies		這些研究的
+is organized as follows		安排如下
+can be written		可以寫成
+as an example		作為一個例子
+it follows that		由此可得
+proof of lemma		引理的證明
+techniques such as		例如…等技術
+the advantages of		…的優點
+the proportion of		…的比例
+the lower bound		下界
+in the sense		在…的意義上
+are used for		被用於
+is difficult to		很難…
+an upper bound		一個上界
+the neural network		神經網路
+it is easy		很容易（it is easy to）
+one or more		一個或多個
+this approach is		這種方法…
+on the number		依…的數量（on the number of）
+compared to other		與其他…相比
+a result of		…的結果（as a result of）
+is an important		是一個重要的…
+this section we		本節中我們…
+the possibility of		…的可能性
+if it is		如果它是…
+the variance of		…的變異數
+using the same		使用相同的…
+can be used for		可用於
+we believe that		我們認為
+set of all		所有…的集合
+the notion of		…的概念
+the best performance		最佳效能
+evaluate the performance of		評估…的效能
+the construction of		…的建構
+can be achieved		可以達成
+the data is		資料是…
+support vector machine		支援向量機
+in a single		在單一…中
+is used as		被用作
+are provided in		列於…
+it is easy to		很容易…
+they can be		它們可以…
+does not have		沒有
+of the above		上述的
+the beginning of		…的開始
+of this work		本研究的
+of our proposed		我們所提出的…
+on the number of		依…的數量
+in the study		在研究中
+widely used in		廣泛用於
+with the highest		具有最高…的
+the percentage of		…的百分比
+are shown in table		如表所示
+convolutional neural networks		卷積神經網路
+of the three		三者的
+are used in		被用於
+be viewed as		可被視為
+the help of		…的幫助（with the help of）
+of the problem		問題的
+of our method		我們方法的
+that can be used		可以被使用的
+the current state		目前的狀態
+in the current		在目前的…
+presented in table		如表所示
+for future research		供未來研究
+can be applied to		可被應用於
+methods such as		例如…等方法
+is shown in figure		如圖所示
+if there is		如果有…
+there are several		有幾個…
+the efficacy of		…的效力
+in this section we		本節中我們…
+for the same		對於相同的…
+there are no		沒有…
+the detection of		…的偵測
+the space of		…的空間
+the introduction of		…的引入
+the study of		…的研究
+have been developed		已被開發
+has not been		尚未被…
+results are shown		結果如…所示
+the most popular		最受歡迎的、最常用的
+the nature of		…的本質
+in the number		在…的數量上
+the aim of		…的目的
+# --- 常用片語 ---
+we use		我們使用
+order to		為了（in order to）
+terms of		就…而言（in terms of）
+this section		本節
+of data		資料的
+this study		本研究
+value of		…的值
+able to		能夠（be able to）
+types of		…的類型
+analysis of		…的分析
+in fig		在圖…中
+accuracy of		…的準確率
+to identify		以識別
+to ensure		以確保
+neural networks		神經網路
+size of		…的大小
+to achieve		以達成
+respect to		關於、相對於（with respect to）
+we propose		我們提出
+we consider		我們考慮
+this work		本研究
+consists of		由…組成
+range of		…的範圍
+to obtain		以獲得
+to address		以解決、以處理
+results in		導致；…中的結果
+shows that		顯示
+to generate		以產生
+in appendix		在附錄中
+ability to		…的能力
+model is		模型是…
+results of		…的結果
+to use		使用
+to provide		以提供
+presented in		呈現於
+case of		…的情況
+to evaluate		以評估
+defined as		定義為
+to find		以找出
+this approach		這種方法
+other hand		另一方面（on the other hand）
+distribution of		…的分佈
+type of		…的類型
+is defined		被定義（is defined as）
+effectiveness of		…的有效性
+values of		…的值
+to learn		以學習
+development of		…的發展、…的開發
+proof of		…的證明
+to detect		以偵測
+to reduce		以減少
+assume that		假設
+we present		我們提出、我們呈現
+model to		讓模型…
+leads to		導致
+rate of		…的比率
+access to		存取、取得
+quality of		…的品質
+described in		說明於
+figure shows		圖中顯示
+of different		不同的…
+there exists		存在
+data is		資料是…
+fact that		…這一事實
+level of		…的程度
+to enhance		以提升
+data from		來自…的資料
+complexity of		…的複雜度
+to perform		以執行
+context of		…的情境
+results are		結果是…
+to determine		以判定
+given by		由…給出
+need for		對…的需求
+is given		已知、給定
+needs to		需要
+to solve		以解決
+impact of		…的影響
+form of		…的形式
+focused on		著重於
+algorithm is		演算法是…
+observe that		觀察到
+combination of		…的組合
+is based		基於（is based on）
+high level		高層次的
+with probability		以…的機率
+we define		我們定義
+designed to		被設計來
+aims to		旨在
+is shown		如…所示
+data to		將資料…
+application of		…的應用
+process of		…的過程
+method is		方法是…
+we provide		我們提供
+our approach		我們的方法
+to create		以建立
+sequence of		一系列的…
+version of		…的版本
+leading to		導致
+generated by		由…產生
+to predict		以預測
+definition of		…的定義
+implementation of		…的實作
+variety of		各種…
+problem of		…的問題
+in real		在真實的…（in real time / in real-world）
+resulting in		導致
+we introduce		我們引入、我們介紹
+approach is		方法是…
+we assume		我們假設
+found in		見於…
+field of		…的領域
+our proposed		我們提出的…
+function of		…的函數
+this method		這個方法
+probability of		…的機率
+we observe		我們觀察到
+discussed in		討論於
+cost of		…的成本
+effect of		…的效果
+subset of		…的子集
+to avoid		以避免
+data in		…中的資料
+possible to		有可能
+addition to		除了…之外（in addition to）
+performance in		在…方面的效能
+understanding of		對…的理解
+proposed method		所提出的方法
+focuses on		著重於
+choice of		…的選擇
+difficult to		難以
+found that		發現
+our model		我們的模型
+learning rate		學習率
+means that		表示
+corresponds to		對應於
+defined in		定義於
+of theorem		定理的
+model for		…的模型
+with different		具有不同的…
+to compute		以計算
+be seen		可以看出（can be seen）
+trained on		在…上訓練
+models are		模型是…
+to assess		以評估
+structure of		…的結構
+to understand		以理解
+importance of		…的重要性
+to extract		以擷取
+to train		以訓練
+obtained by		由…得到
+to capture		以捕捉
+evaluation of		…的評估
+we compare		我們比較
+are shown		如…所示
+nature of		…的本質
+we find		我們發現
+method for		…的方法
+we obtain		我們得到
+role in		在…中的角色
+properties of		…的性質
+representation of		…的表示
+we need		我們需要
+to support		以支援
+data sets		資料集
+future work		未來工作
+high accuracy		高準確率
+# --- 搭配詞（原形） ---
+solve problem		解決問題
+improve performance		提升效能
+use model		使用模型
+use method		使用方法
+train model		訓練模型
+play role		扮演角色、發揮作用
+achieve performance		達到…的效能
+use widely		被廣泛使用
+achieve accuracy		達到…的準確率
+use algorithm		使用演算法
+iot device		物聯網裝置
+use datum		使用資料
+use technique		使用技術
+use commonly		常被使用
+high quality		高品質
+evaluate performance		評估效能
+wide range		廣泛範圍
+extract feature		擷取特徵
+different type		不同類型
+use dataset		使用資料集
+bind lower		下界（lower bound）
+address challenge		應對挑戰
+deep network		深度網路
+propose method		提出方法
+previous work		先前的研究
+improve accuracy		提升準確率
+good performance		良好的效能
+future research		未來研究
+large model		大型模型
+use approach		使用方法
+optimal solution		最佳解
+address issue		處理問題
+systematic review		系統性回顧
+high probability		高機率
+recent year		近年
+provide insight		提供見解
+grain fine		細粒度（fine-grained）
+conduct experiment		進行實驗
+computational cost		計算成本
+convolutional network		卷積網路
+standard deviation		標準差
+prior work		先前的研究
+provide information		提供資訊
+generative model		生成模型
+use function		使用函數
+smart contract		智慧合約
+answer question		回答問題
+present result		呈現結果
+traditional method		傳統方法
+large dataset		大型資料集
+bad case		最壞情況（worst case）
+recent work		近期研究
+improve efficiency		提升效率
+use network		使用網路
+high rate		高比率
+achieve result		獲得…的結果
+improve significantly		顯著提升
+connect fully		全連接（fully connected）
+special case		特例
+enhance performance		提升效能
+small number		少量
+good result		良好的結果
+convolutional layer		卷積層
+tune fine		微調（fine-tune）
+address problem		解決問題
+publicly available		公開可用的
+compare performance		比較效能
+future direction		未來方向
+high value		高數值
+propose model		提出模型
+different model		不同的模型
+low rank		低秩
+propose algorithm		提出演算法
+different method		不同的方法
+provide overview		提供概述
+social medium		社群媒體（social media）
+deep model		深度模型
+demonstrate performance		展現效能
+propose approach		提出方法
+previous study		先前的研究
+superior performance		優越的效能
+reduce cost		降低成本
+propose framework		提出框架
+reduce number		減少數量
+contain information		包含資訊
+high score		高分
+collect datum		收集資料
+learn representation		學習表示（表徵學習）
+low bound		下界（lower bound）
+select randomly		隨機選取
+main result		主要結果
+gaussian distribution		高斯分佈
+use feature		使用特徵
+significant improvement		顯著改善
+reduce significantly		顯著減少
+low latency		低延遲
+use information		使用資訊
+use tool		使用工具
+virtual environment		虛擬環境
+large size		大尺寸、大規模
+downstream task		下游任務
+previous section		前一節
+short term		短期
+different level		不同層級
+outperform method		優於…方法
+posterior distribution		後驗分佈
+reduce time		縮短時間
+recent study		近期研究
+dimensional space		維空間（如 high-dimensional space）
+improve quality		提升品質
+high order		高階
+provide result		提供結果
+demonstrate effectiveness		證明有效性
+significant difference		顯著差異
+perform task		執行任務
+small size		小尺寸
+achieve rate		達到…的比率
+synthetic datum		合成資料
+high resolution		高解析度
+improve far		進一步改善（further improve）
+linear model		線性模型
+satisfy condition		滿足條件
+use system		使用系統
+false rate		誤判率（如 false positive rate）
+use technology		使用技術
+obtain result		獲得結果
+neural model		神經模型
+evaluate model		評估模型
+second order		二階
+main contribution		主要貢獻
+near neighbor		最近鄰（nearest neighbor）
+consider case		考慮…的情況
+positive rate		陽性率（如 true positive rate）
+extract information		擷取資訊
+use set		使用集合
+large value		較大的值
+develop model		開發模型
+medical image		醫學影像
+related work		相關研究
+conduct study		進行研究
+train network		訓練網路
+random forest		隨機森林
+use metric		使用指標
+big datum		大數據（big data）
+pose challenge		帶來挑戰
+use learning		使用學習方法
+different approach		不同的方法
+prior knowledge		先驗知識
+computational resource		計算資源
+enhance accuracy		提升準確率
+provide analysis		提供分析
+build model		建立模型
+high cost		高成本
+logistic regression		邏輯斯迴歸
+report result		報告結果
+predictive model		預測模型
+perform analysis		進行分析
+meet requirement		符合需求
+analyze datum		分析資料
+sufficiently large		足夠大
+increase number		增加數量
+denote set		表示集合
+primary study		主要研究（文獻回顧中的原始研究）
+apply method		應用方法
+key value		鍵值
+wireless network		無線網路
+systematic literature		系統性文獻（systematic literature review）
+social network		社群網路
+complete proof		完整證明
+new method		新方法
+detect attack		偵測攻擊
+hybrid model		混合模型
+different value		不同的值
+find solution		找到解
+low value		低數值
+provide solution		提供解決方案
+sensitive datum		敏感資料
+early stage		早期階段
+raw datum		原始資料
+develop system		開發系統
+small value		較小的值
+second term		第二項
+high throughput		高吞吐量
+affect performance		影響效能
+consider problem		考慮問題
+maximum number		最大數量
+achieve goal		達成目標
+high frequency		高頻
+process datum		處理資料
+sensitive information		敏感資訊
+address limitation		解決限制
+theoretical analysis		理論分析
+low resource		低資源
+binary classification		二元分類
+outperform model		優於…模型
+face challenge		面臨挑戰
+low rate		低比率
+conduct analysis		進行分析
+significant challenge		重大挑戰
+generate datum		產生資料
+produce result		產生結果
+iot system		物聯網系統
+important role		重要角色
+comparative analysis		比較分析
+different size		不同大小
+online learning		線上學習
+enhance efficiency		提升效率
+different dataset		不同的資料集
+reduce complexity		降低複雜度
+fair comparison		公平比較
+outperform significantly		顯著優於
+propose recently		近期提出
+outperform baseline		優於基準方法
+use value		使用數值
+capture information		擷取資訊
+achieve score		達到…的分數
+biometric system		生物辨識系統
+novel approach		新穎的方法
+conditional distribution		條件分佈
+compare result		比較結果
+large set		大型集合
+hidden layer		隱藏層
+crucial role		關鍵角色
+efficient algorithm		高效率演算法
+linear regression		線性迴歸
+semantic information		語意資訊
+use strategy		使用策略
+use frequently		經常使用
+adversarial attack		對抗式攻擊
+iot network		物聯網網路
+yield result		產生結果
+original image		原始影像
+academic performance		學業表現
+use fact		利用…的事實
+develop method		開發方法
+facial expression		臉部表情
+original datum		原始資料
+valuable insight		寶貴的見解
+wearable device		穿戴式裝置
+high number		大量
+recurrent network		遞迴網路
+learn feature		學習特徵
+compare method		比較方法
+good model		好的模型
+high education		高等教育（higher education）
+extensive experiment		大量實驗
+learn model		學習模型
+use framework		使用框架
+our method		我們的方法
+this case		這種情況（in this case）

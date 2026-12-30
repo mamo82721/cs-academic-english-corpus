@@ -1,0 +1,7 @@
+runtime/
+data/
+models/
+_download/
+__pycache__/
+*.pyc
+.env

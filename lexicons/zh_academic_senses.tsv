@@ -1,0 +1,149 @@
+# 資工學術語境補充釋義（本平台人工編寫，非語料自動產生）。格式：英文原形<TAB>spaCy 詞性（可留空）<TAB>中文意思
+# 網站優先顯示此處釋義，其餘單字顯示 ECDICT 英漢詞典釋義。
+datum	NOUN	資料
+data	NOUN	資料
+base	VERB	以…為基礎（常見 based on）
+model	NOUN	模型
+use	VERB	使用、利用
+use	NOUN	使用、用途
+method	NOUN	方法
+result	NOUN	結果
+result	VERB	導致、產生（result in）
+study	NOUN	研究
+work	NOUN	研究工作、相關研究、作品
+paper	NOUN	論文
+section	NOUN	章節、節
+network	NOUN	網路；（神經）網路
+performance	NOUN	效能、表現、性能
+function	NOUN	函數、函式、功能
+feature	NOUN	特徵、功能
+approach	NOUN	方法、做法、途徑
+propose	VERB	提出
+dataset	NOUN	資料集
+set	NOUN	集合、一組
+process	NOUN	過程、流程、處理程序
+training	NOUN	訓練（如模型訓練）
+train	VERB	訓練（模型）
+image	NOUN	影像、圖片
+parameter	NOUN	參數
+level	NOUN	層級、程度、水準
+state	NOUN	狀態
+table	NOUN	表格、資料表
+layer	NOUN	層（如神經網路層）
+order	NOUN	順序、次序；階（數學）
+space	NOUN	空間
+figure	NOUN	圖（論文中的圖）、數字
+non	ADJ	非（字首，如 non-linear）
+class	NOUN	類別
+framework	NOUN	框架、架構
+matrix	NOUN	矩陣
+loss	NOUN	損失（如損失函數）
+node	NOUN	節點
+detection	NOUN	偵測、檢測
+device	NOUN	裝置、設備
+graph	NOUN	圖（圖論）、圖表
+setting	NOUN	設定、情境、實驗設置
+representation	NOUN	表示、表徵
+let	VERB	令、設（數學敘述，如 Let x be …）
+score	NOUN	分數
+component	NOUN	元件、組成部分
+architecture	NOUN	架構（系統或模型架構）
+address	VERB	處理、解決（問題）
+instance	NOUN	實例、例子
+significant	ADJ	顯著的、重要的
+denote	VERB	表示、代表（符號）
+prediction	NOUN	預測
+code	NOUN	程式碼、編碼
+memory	NOUN	記憶體、記憶
+context	NOUN	情境、上下文、脈絡
+input	NOUN	輸入
+output	NOUN	輸出
+rate	NOUN	比率、速率
+term	NOUN	術語、項（數學）
+solution	NOUN	解決方案、解
+accuracy	NOUN	準確率、準確度
+case	NOUN	情況、案例
+point	NOUN	點、論點
+value	NOUN	值、價值
+evaluate	VERB	評估
+evaluation	NOUN	評估
+test	NOUN	測試
+sample	NOUN	樣本
+random	ADJ	隨機的
+optimization	NOUN	最佳化
+probability	NOUN	機率
+vector	NOUN	向量
+distribution	NOUN	分布
+domain	NOUN	領域；定義域
+quality	NOUN	品質
+target	NOUN	目標
+source	NOUN	來源
+environment	NOUN	環境
+cost	NOUN	成本、代價
+tool	NOUN	工具
+sequence	NOUN	序列
+resource	NOUN	資源
+technology	NOUN	技術、科技
+note	VERB	注意、指出
+observe	VERB	觀察到
+present	VERB	提出、呈現
+apply	VERB	應用、套用
+improve	VERB	改善、提升
+perform	VERB	執行、進行；表現
+outperform	VERB	優於、勝過
+robust	ADJ	穩健的、強健的
+baseline	NOUN	基準方法、基線
+benchmark	NOUN	基準測試、評測基準
+metric	NOUN	指標、度量
+respectively	ADV	分別地
+existing	ADJ	現有的
+novel	ADJ	新穎的
+effective	ADJ	有效的
+efficient	ADJ	高效率的
+implement	VERB	實作、實施
+implementation	NOUN	實作、實現
+deploy	VERB	部署
+query	NOUN	查詢
+label	NOUN	標籤
+cluster	NOUN	叢集、群集
+kernel	NOUN	核（核函數）、核心
+conduct	VERB	進行、實施
+play	VERB	扮演、發揮（常見 play a role）
+role	NOUN	角色、作用
+solve	VERB	解決、求解
+extract	VERB	擷取、提取
+achieve	VERB	達成、獲得
+issue	NOUN	議題、問題
+insight	NOUN	洞見、深入的理解
+gain	VERB	獲得
+reveal	VERB	揭示、顯示
+yield	VERB	產生、得到（結果）
+conduct	NOUN	行為、實施
+based on		基於、根據
+set of		一組…、…的集合
+shown in		如…所示
+as shown in		如…所示
+this paper		本論文
+in this paper		在本論文中
+et al		等人（引用多位作者時使用）
+in figure		在圖…中
+in table		在表…中
+note that		請注意、值得注意的是
+in section		在第…節
+deep learning		深度學習
+neural network		神經網路
+machine learning		機器學習
+number of		…的數量
+the number of		…的數量
+use of		…的使用
+the use of		…的使用
+performance of		…的效能
+the performance of		…的效能
+to improve		以改善、為了提升
+compared to		與…相比
+compared with		與…相比
+in addition		此外
+as follows		如下
+in order to		為了
+with respect to		關於、相對於
+take into account		考慮到、將…納入考量

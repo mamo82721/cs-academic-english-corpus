@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "base_url": "https://github.com/mamo82721/cs-academic-english-corpus/releases/download/v1.0.0",
+  "required_bytes": 12884901888,
+  "resources": {
+    "name": "runtime-resources.zip",
+    "size": 289016119,
+    "sha256": "a29378a9d4b19efd7ba82a84a0f9079fb0bec9e1d58cb3b19f61d86aea6fd424"
+  },
+  "database": {
+    "file": "cs-academic-english-10000.duckdb",
+    "documents": 10000,
+    "size": 8591257600,
+    "parts": [
+      {
+        "name": "corpus-database-01.xz",
+        "size": 909384300,
+        "sha256": "761e2c5e6d8efc12584cea857411c1d4b6f295ca8b36064c945816f5231fd148",
+        "offset": 0,
+        "raw_sha256": "155adad7e4d8fa0d4e05136230cc383c92f8a0ab61de2cce902e302f7022d76d"
+      },
+      {
+        "name": "corpus-database-02.xz",
+        "size": 974378720,
+        "sha256": "fd9a050b04e369c97624fef2ecc96715d27fe5d9c7593bd4caa419e222ffd708",
+        "offset": 2000000000,
+        "raw_sha256": "1329f9c950d6d5ec004763831bb287405b254bf55a26b7ed2a2f19f91e88ca74"
+      },
+      {
+        "name": "corpus-database-03.xz",
+        "size": 929291344,
+        "sha256": "cc0cbfe94e6e22379d30dcaf60c4009cbfd02768c0dc6b675ba5c4af3c22358e",
+        "offset": 4000000000,
+        "raw_sha256": "2abae066aba5c7892634aa0b2b18c9bfcdc9cec64d19c0a234fee8cbcb6ee434"
+      },
+      {
+        "name": "corpus-database-04.xz",
+        "size": 977445120,
+        "sha256": "10ef3532182f837453292a472642b08a305b2461231590a996c8826855d7d3d6",
+        "offset": 6000000000,
+        "raw_sha256": "8c888f199214d373ee9865b1e3d337b0be5226bd510f1e50766b5def45bdffff"
+      },
+      {
+        "name": "corpus-database-05.xz",
+        "size": 293635616,
+        "sha256": "d7556c561319fe3f41482d715943faa4fa807fbb12cd50cd419484a86df0229f",
+        "offset": 8000000000,
+        "raw_sha256": "c4270ddceae9e80634cc8bec118a0bcab96799d12ae3d4889d9271105018e4d2"
+      }
+    ]
+  }
+}

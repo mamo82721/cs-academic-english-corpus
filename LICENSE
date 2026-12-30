@@ -1,0 +1,45 @@
+資工學術英文學習平台　非商業使用授權條款
+版本 1.0
+
+著作權所有 (c) 2026 mamo82721。保留所有權利。
+
+一、適用範圍
+本條款適用於著作權人自行開發的成果（以下稱「本作品」），包括網站程式碼、安裝及
+啟動腳本、中文釋義補充資料、說明文件，以及著作權人就語料統計資料所享有的權利。
+第三方詞典、翻譯模型、軟體套件及論文例句不適用本條款，依各自原有授權使用，詳見
+THIRD_PARTY_NOTICES.md。本條款不限制第三方授權所賦予的權利。
+
+二、允許事項
+在遵守本條款的前提下，任何人可以免費：
+1. 從官方 GitHub 專案下載、安裝及使用本作品。
+2. 將本作品用於個人學習、教育及非商業學術研究。
+3. 自行修改本作品，供前述用途使用。
+4. 分享官方 GitHub 專案網址及官方下載連結。
+5. 在學習、教學及非商業學術成果中使用查詢結果，論文例句須依其原有授權標示來源。
+
+三、禁止事項
+未經著作權人事前書面同意，不得：
+1. 重新發布、重新上傳、鏡像或重新打包散布本作品的原版或修改版，無論是否收費。
+2. 將本作品的全部或部分用於商業用途，包括販售、轉售、出租、付費服務或商業產品。
+3. 移除或變更本作品的著作權及授權標示。
+GitHub 服務條款允許使用者在 GitHub 上瀏覽及分叉（fork）公開專案的部分，不受第 1 款限制。
+
+四、權利保留
+本條款未明示授予的權利，均由著作權人保留。違反本條款者，其授權自動終止。
+
+五、免責聲明
+本作品依「現狀」提供，不附任何明示或默示擔保。在法律允許的範圍內，著作權人不就使用
+本作品所生的損害負責。
+
+官方專案：https://github.com/mamo82721/cs-academic-english-corpus
+
+------------------------------------------------------------------------------
+English summary (the Chinese text above prevails)
+
+Copyright (c) 2026 mamo82721. All rights reserved. You may download, use and
+privately modify this work free of charge for personal, educational and
+non-commercial academic purposes, and share links to the official GitHub
+project. Redistribution or repackaging of original or modified versions, and
+any commercial use, sale or resale, are prohibited without prior written
+permission. Third-party components remain under their own licences; see
+THIRD_PARTY_NOTICES.md. Provided "as is", without warranty of any kind.
